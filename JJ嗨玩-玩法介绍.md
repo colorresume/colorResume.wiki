@@ -12,3 +12,5 @@
 如果您对该应用有良好的看法，或者您在游戏过程中有任何疑问，请随时与应用开发者联系，联系方式如下：
 
 电子邮件地址：colorresume@sina.com
+
+gAsdfgJA9Jak@gmail.com
